@@ -331,6 +331,43 @@ entries:
     - https://charts.chaos-mesh.org/chaos-mesh-2.8.0.tgz
     version: 2.8.0
   - annotations:
+      artifacthub.io/containsSecurityUpdates: "true"
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/operator: "true"
+      artifacthub.io/operatorCapabilities: Seamless Upgrades
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 2.7.4
+    created: "2026-11-17T03:54:06.474222148Z"
+    description: Chaos Mesh is a cloud-native Chaos Engineering platform that orchestrates
+      chaos on Kubernetes environments.
+    digest: 1468771b02d2eee3f39ae2791868d86002015d5a56871697a605f2cd1342eb92
+    home: https://chaos-mesh.org
+    icon: https://raw.githubusercontent.com/chaos-mesh/chaos-mesh/master/static/logo.svg
+    keywords:
+    - chaos-engineering
+    - resiliency
+    - fault-injection
+    - kubernetes
+    - testing
+    maintainers:
+    - email: cwen@pingcap.com
+      name: cwen0
+    - email: yangkeao@chunibyo.icu
+      name: YangKeao
+    - email: wenghao@pingcap.com
+      name: dcalvin
+    - email: yb532204897@gmail.com
+      name: yeya24
+    - email: tttick@gmail.com
+      name: Gallardot
+    name: chaos-mesh
+    sources:
+    - https://github.com/chaos-mesh/chaos-mesh
+    urls:
+    - https://charts.chaos-mesh.org/chaos-mesh-2.7.4.tgz
+    version: 2.7.4
+  - annotations:
       artifacthub.io/containsSecurityUpdates: "false"
       artifacthub.io/license: Apache-2.0
       artifacthub.io/operator: "true"
@@ -2373,4 +2410,4 @@ entries:
     urls:
     - https://charts.chaos-mesh.org/chaos-mesh-v0.2.0.tgz
     version: v0.2.0
-generated: "2026-11-06T03:24:19.753813878Z"
+generated: "2026-11-17T03:54:06.460793529Z"
